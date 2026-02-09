@@ -54,6 +54,7 @@ def main():
         print(f"\n{item_to_find} was found at index {index}")
 
 # This code will run if this file is executed directly
-# (i.e not called by another program)
+# (i.e. not called by another program)
 if __name__ == "__main__":
     main()
+
